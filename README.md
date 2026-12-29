@@ -58,7 +58,12 @@ On Windows 11, the same day: the real program played the whole show 20 times wit
 `ui.mjs --emu`: 50 times with the real firmware on the emulated chip.
 `native_cross.py`: 20,000 profiles, the same answers.
 
-Not tested: the real board, macOS, and a real memory stick.
+With the real Keyway board and its firmware of 29 December, on Windows 11, 29 and 30 December: a script clicked through the whole
+show six times in the real program (read, make a card, compare, damage five bytes, repair), and each time the seal fitted again. In
+five rounds, putting a card on the board took 2 seconds, and damage and repair half a second each. The sixth was slower on purpose,
+for a film. That was one board and one laptop.
+
+Not tested: a cable that comes out while the program works with the real board, a second board, macOS, and a real memory stick.
 
 ## Licences
 
