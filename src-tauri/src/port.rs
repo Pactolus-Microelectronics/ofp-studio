@@ -62,10 +62,21 @@ impl<F: Fn(&str)> Sorter<F> {
     }
 }
 
+/// Windows lets only one read or write at a time into an open port, and doesn't share it fairly. A read that waits for the
+/// board can hold up a question for seconds. So this one never waits: it asks how many bytes are here, and reads only those.
+/// With none it says 0, and then the loop in `start` sleeps for 5 ms.
+struct Quiet(Box<dyn serialport::SerialPort>);
+impl Read for Quiet {
+    fn read(&mut self, to: &mut [u8]) -> io::Result<usize> {
+        let n = to.len().min(self.0.bytes_to_read()? as usize);
+        if n == 0 { Ok(0) } else { self.0.read(&mut to[..n]) }
+    }
+}
+
 impl Link {
     pub fn open(name: &str, by_itself: impl Fn(&str) + Send + 'static) -> io::Result<Self> {
         let port = serialport::new(name, 115_200).timeout(Duration::from_millis(50)).open()?;
-        Self::start(port.try_clone()?, port, by_itself).greet()
+        Self::start(Quiet(port.try_clone()?), port, by_itself).greet()
     }
 
     /// A half line can wait in the board from before, or its boot in the cable. The first question may get a wrong answer, so
