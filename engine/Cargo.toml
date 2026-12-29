@@ -1,0 +1,20 @@
+[package]
+name = "studio-engine"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Everything that OFP Studio calculates: read, write, check, heal, and the OFP profile on the card."
+publish = false
+[lib]
+name = "studio_engine"
+crate-type = ["cdylib"]
+[dependencies]
+spdr = { version = "0.1.2", default-features = false }
+keyway = { path = "../../keyway/core" }
+open-fast-profile = { path = "../../open-fast-profile/rust" }
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+[workspace]

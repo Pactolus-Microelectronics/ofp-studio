@@ -1,0 +1,20 @@
+target/
+src-tauri/gen/
+node_modules/
+__pycache__/
+# Programs are for a release, and never for a commit.
+*.exe
+*.dll
+*.pdb
+*.elf
+# A card can hold a serial number. The only one here is the public card in ui/start.js.
+*.spd
+*.bin
+*.ofp.toml
+private-cards/
+cards.h
+cards-private.js
+# A picture of the app can show a card. The icon can't.
+*.png
+!/src-tauri/icons/icon.png
+.env

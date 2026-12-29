@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost">
+<title>OFP Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side" aria-label="Cards and profiles"></aside>
+<main id="main"></main>
+<div id="alarm"></div>
+<div id="layer"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="pick" accept=".bin,.spd,.toml,.txt" hidden>
+<script src="engine.js"></script>
+<script src="card.js"></script>
+<script src="device.js"></script>
+<script src="host.js"></script>
+<script src="start.js"></script>
+<script src="stick.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

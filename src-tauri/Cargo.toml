@@ -1,0 +1,31 @@
+[package]
+name = "ofp-studio"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "Apache-2.0"
+description = "Makes fast profiles for DDR5 memory, in XMP, EXPO and Open Fast Profile."
+publish = false
+
+
+[features]
+default = ["custom-protocol"]
+# The program carries its pages inside. Without this, it would look for a web server.
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+serialport = "4"
+tauri = "2"
+tauri-plugin-dialog = "2"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+
+[workspace]
