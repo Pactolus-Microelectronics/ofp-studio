@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use OFP Studio, please cite it like this.
+title: "OFP Studio"
+abstract: >-
+  A desktop app for the fast profiles of DDR5 memory. It compares Intel XMP 3.0, AMD EXPO and Open Fast Profile (OFP) byte
+  by byte, makes new profiles, and puts them on the Keyway board or into a file.
+type: software
+authors:
+  - given-names: Mert Efe
+    family-names: Şensoy
+    affiliation: Pactolus Microelectronics
+version: 0.1.0
+date-released: 2026-12-30
+# The licence of the code. The practice card is under the MIT License and the typefaces under the SIL Open Font
+# License, see LICENSES/ and ui/fonts/.
+license: Apache-2.0
+repository-code: https://github.com/Pactolus-Microelectronics/ofp-studio
+keywords:
+  - DDR5
+  - SPD
+  - XMP
+  - EXPO
+  - Tauri

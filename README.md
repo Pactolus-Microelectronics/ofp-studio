@@ -5,6 +5,11 @@ profiles, and writes each one three times: as Intel XMP 3.0 and AMD EXPO for the
 [OFP profile](https://github.com/Pactolus-Microelectronics/open-fast-profile/blob/main/CARD.md) for people. That one says
 who made the profile and where its numbers come from. Its seal finds accidental changes.
 
+<img src="docs/ofp-studio.jpg" width="720" alt="OFP Studio with the profile MERT: a table shows the speed, the timings and the voltage in XMP, EXPO and OFP side by side, with the real bytes. The name stands only in XMP. Only OFP says who made the profile and on which day, and has a seal">
+
+The presentation of 30 December 2026: [PDF](presentation/Keyway-presentation.pdf) and
+[PowerPoint](presentation/Keyway-presentation.pptx). The PowerPoint has the films inside.
+
 This is version 0.1, a draft. **It writes to the [Keyway board](https://github.com/Pactolus-Microelectronics/keyway) and to
 files, and not to the RAM in your computer.** Nobody has started a computer with a card that was made here. Don't write one to
 a memory stick: a wrong voltage can damage it, and a wrong card can stop the computer from starting.
@@ -15,7 +20,8 @@ a memory stick: a wrong voltage can damage it, and a wrong card can stop the com
 - **New profile:** choose a name, a speed, timings and a voltage. Then put it on the card, or keep it for the next one
 - **Health:** see every byte of the profiles, damage five of them, and repair them from the twin format. The seal shows
   if every byte is back
-- **Text:** the whole card as a small text file that you can change and share
+- **Text:** the fast profiles of the card as a small text file that you can change and share. Its format is
+  [Open Fast Profile](https://github.com/Pactolus-Microelectronics/open-fast-profile)
 
 Without a board, the app has a practice stick, and it opens card files of 1,024 bytes (`.bin`, `.spd`). A board with a CP2102
 adapter is found by itself. Before the app puts a card on the board, the old one goes into the folder `old-cards` in the app's
