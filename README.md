@@ -76,7 +76,7 @@ Not tested: a cable that comes out while the program works with the real board, 
 Apache 2.0. The practice card in `ui/start.js` is a public copy from
 [ddr5-spd-recovery](https://github.com/ubihazard/ddr5-spd-recovery), MIT, copyright Ubihazard: `LICENSES/MIT-ubihazard.txt`. The
 typefaces Inter and JetBrains Mono have the SIL Open Font License, in `ui/fonts/`. The engine contains
-[spdr](https://github.com/The-Open-Memory-Initiative-OMI/spdr), Apache 2.0. `Cargo.lock` names the other Rust packages, each with
+[spdr](https://github.com/Pactolus-Microelectronics/spdr), Apache 2.0. `Cargo.lock` names the other Rust packages, each with
 its own licence. In the Windows program, `serialport` and `option-ext` have the MPL 2.0. XMP is a trademark of Intel Corporation. EXPO
 and AMD are trademarks of Advanced Micro Devices, Inc. This project isn't connected to, or approved by, Intel, AMD or JEDEC.
 Made with AI help (Claude).
